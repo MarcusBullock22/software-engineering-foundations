@@ -9,4 +9,6 @@ A collection of early Java exercises in object-oriented design, desktop interfac
 | Calculations | [Investment growth](interest/interest/src/interest) · [Payroll](Pay/src) · [Wind speed](WindSpeed/src) |
 | Desktop interfaces | [GUI exercises](GUI2/GUI2/src) · [Movie tickets](MovieTickets/MovieTickets/src) |
 
-Open one project at a time in your Java IDE. Use its own `src` folder as the source root. Some exercises reuse class names, so compiling all directories into one output folder can cause collisions.
+## Local run
+
+Each exercise runs in a Java IDE with its own `src` folder as the source root. For example, the Bank project uses `Bank/src` and starts from `TestBankAccount`. Separate classpaths prevent name collisions between exercises.
